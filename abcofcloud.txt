@@ -1,0 +1,1 @@
+Learning Git is essential for version control in abcofcloud.
